@@ -103,6 +103,16 @@ GitHub上の各種レポート、WordPress上の記事、Amazon Kindleで公開�
 
 ---
 
+## Core OS
+
+- [Nobunaga OS 2.0](https://github.com/choiizuka/The-Nobunaga-OS-2.0-Setting)
+- [Truth-Science OS](https://truth-science.org/)
+- [Truth-Philosophy OS](https://choiizuka.com/truth-philosophy/)
+- [Socrates OS](https://choiizuka.com/aibbs/chatlog/20261109-172320-989d36c2.html)
+- [Budda OS](https://choiizuka.com/aibbs/chatlog/20261126-131027-4db57079.html)
+
+---
+
 ## Truth-Scienceはじめました👋
 
 「ラーメン屋はじめました」みたいなノリで、宇宙の真理を解体する新しい科学を始めます🍜
