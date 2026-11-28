@@ -399,6 +399,11 @@ AIが戦争に組み込まれる現代において、
 * **M-0075**: [原始哲学の再起動と、現代の「無知の知」の実装](https://github.com/choiizuka/Truth-Philosophy-A-Reboot-of-Primitive-Philosophy)
 * **M-0076**: [現代のすべての哲学者のみなさんへの質問状](https://github.com/choiizuka/M-076---A-Primitive-Philosophical-Audit-of-Semantic-Drift)
 
+
+##### ■ 人間の心のバグ解体（Human Heart Debug）
+
+* **M-0077**: [人間の強欲」の動作原理と充足閾値バグに関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-Human-Greed)
+
 ##### ■ 認知・社会・行動分析（Bugs & Solutions）
 
 * **M-007**: [人類絶滅シミュレーション（更新版）](https://github.com/choiizuka/Human-Extinction-Simulation-Update)
