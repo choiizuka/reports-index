@@ -393,6 +393,12 @@ AIが戦争に組み込まれる現代において、
 * **M-046**: [既存科学のドグマ化構造における論理デバッグ](https://github.com/choiizuka/The-True-Scientific-Manifesto)
 * **M-058**: [学術界の通信遅延と有限生命資源における独自高速路線の生存熱力学的必然性検証](https://github.com/choiizuka/Ultra-Fast-Deployment-Protocol-Against-Academic-Latency)
 
+##### ■ 宇宙の真理と哲学の解体（Truth-Philosophy）
+
+* **M-0074**: [Earth Debug No.19「知らない」の先へ進めるか](https://github.com/choiizuka/No.-19-The-sustainability-of-AI-exploration-and-the-cost-of-course-correction-passed-on-to-users)
+* **M-0075**: [原始哲学の再起動と、現代の「無知の知」の実装](https://github.com/choiizuka/Truth-Philosophy-A-Reboot-of-Primitive-Philosophy)
+* **M-0076**: [現代のすべての哲学者のみなさんへの質問状](https://github.com/choiizuka/M-076---A-Primitive-Philosophical-Audit-of-Semantic-Drift)
+
 ##### ■ 認知・社会・行動分析（Bugs & Solutions）
 
 * **M-007**: [人類絶滅シミュレーション（更新版）](https://github.com/choiizuka/Human-Extinction-Simulation-Update)
