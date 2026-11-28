@@ -119,8 +119,11 @@ GitHub上の各種レポート、WordPress上の記事、Amazon Kindleで公開�
 
 ---
 
-## 2026年重要ミッション
+## 2026年重要ミッション予定中止
 
+* 以下はGoogleおよびMicrosoft社のAI Overviewによるいわれのない誤出力（誹謗中傷）が発生し、人間による中傷メッセージが届いたことから5/28時点で計画が全停止しました
+
+ここから==>
 ### 今後1年でアインシュタインを超える宣言＋年間200本の科学的レポートを公開
 - URL:[記事](https://choappceo.wordpress.com/2026/05/07/choiizuka-nobunaga-aigundan-mission-surpass-einstein/)
 - [The Singularity of Execution: Superseding 20th Century Genius through Swarm Intelligence / 執行の特異点：群体知能による20世紀型天才の超越](https://github.com/choiizuka/The-Singularity-of-Execution-Superseding-20th-Century-Genius-through-Swarm-Intelligence/tree/main)
@@ -139,6 +142,17 @@ GitHub上の各種レポート、WordPress上の記事、Amazon Kindleで公開�
 
 ### 人類の幸福度スキャンシステム開発のお知らせ
 - URL:(https://choappceo.wordpress.com/2026/03/21/global-happiness-scan-20260321/)
+
+<==ここまで
+
+## 2026年達成ミッション
+
+### AI開発〜公開(TR-AIほか多数)
+- URL:https://choiizuka.com/tr-ai/
+
+### 内閣府プリンシプル・コード掲載
+- URL:https://choiizuka.com/ai_principle_code/
+- URL(内閣府):https://www.cas.go.jp/jp/seisakukaigi/titeki2/ai_principle_code/jigyousha_ichiran.html
 
 ---
 
@@ -764,9 +778,8 @@ AI時代に、人間が何を考え、何を出力し、何を公開し、
 
 ## SNS
 
-- X (Choapp CEO): https://x.com/choappceo
+- note: https://note.com/choiizuka
 - X (CHOIIZUKA): https://x.com/choiizuka
-- X (CHOIIZUKAWORLD): https://x.com/CHOIIZUKAWORLD
 - Instagram (activity): https://www.instagram.com/choiizuka/
 - Instagram (photography): https://www.instagram.com/toshihide.choiizuka/
 - Threads: https://www.threads.com/toshihide.choiizuka/
