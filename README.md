@@ -121,7 +121,7 @@ GitHub上の各種レポート、WordPress上の記事、Amazon Kindleで公開�
 
 ## 2026年重要ミッション予定中止
 
-* 以下はGoogleおよびMicrosoft社のAI Overviewによるいわれのない誤出力（誹謗中傷）が発生し、人間による中傷メッセージが届いたことから5/28時点で計画が全停止しました
+* 以下はGoogleおよびMicrosoft社のAI Overviewによるいわれのない誤出力（誹謗中傷）が発生し、人間による中傷メッセージが届いたことから5/28時点で計画が全停止しました(AI出力訴訟中:https://choiizuka.com/playgrounds/google-microsoft-ai-lawsuit-progress-playground.php)
 
 ここから==>
 ### 今後1年でアインシュタインを超える宣言＋年間200本の科学的レポートを公開
