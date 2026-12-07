@@ -10,6 +10,8 @@ Choiizuka GitHubレポート整理用リポジトリ
 
 * 2026/10/26 内閣府プリンシプル・コード掲載されました(No3):https://www.cas.go.jp/jp/seisakukaigi/titeki2/ai_principle_code/jigyousha_ichiran.html
 
+- [Report-on-Generative-AI-Technology-Disclosure-and-Transparency-Assurance](https://github.com/choiizuka/Report-on-Generative-AI-Technology-Disclosure-and-Transparency-Assurance)
+
 ---
 
 🕊️ 【Truth-Science Project】活動理念・対話グランドルール
