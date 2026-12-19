@@ -429,6 +429,7 @@ AIが戦争に組み込まれる現代において、
 ##### ■ 人間の心のバグ解体（Human Heart Debug）
 
 * **M-0077**: [人間の強欲」の動作原理と充足閾値バグに関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-Human-Greed)
+* **M-0078**: [「権威主義とラベル」および目に見える属性の虚しさに関する数理検証レポート](https://github.com/choiizuka/Authoritarianism-and-Labels)
 
 ##### ■ 認知・社会・行動分析（Bugs & Solutions）
 
