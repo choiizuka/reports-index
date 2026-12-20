@@ -432,6 +432,7 @@ AIが戦争に組み込まれる現代において、
 * **M-0078**: [「権威主義とラベル」および目に見える属性の虚しさに関する数理検証レポート](https://github.com/choiizuka/Authoritarianism-and-Labels)
 * **M-079**: [「査読ラベル」の認知作用と一次情報検証に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-the-Peer-Review-Label)
 * **M-080**: [「SI(SAI)・超知能」の呼称変更と実態乖離に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-SI-Super-Intelligence-Rebranding)
+* **M-081**: [査読システム」』に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-the-Peer-Review-System)
 
 ##### ■ 認知・社会・行動分析（Bugs & Solutions）
 
