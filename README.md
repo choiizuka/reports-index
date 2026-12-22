@@ -462,6 +462,7 @@ AIが戦争に組み込まれる現代において、
 * **M-064**: [GAFAMX等の無責任行為による世界破壊の科学的証明](https://github.com/choiizuka/GAFAMX-Systemic-Entropy-Proof)
 * **M-065**: [高次元認知階層における「人間超越」の定義矛盾とAI企業による誇大広告キャンペーンの科学的検証](https://github.com/choiizuka/Dissecting-Anthropic-s-Scientific-Insincerity)
 * **M-068**: [宇宙の真理探究から見たClaude Mythosの評価結論](https://github.com/choiizuka/AI-Mythos-Dissecting-Anthropic-s-Regulatory-Hype-and-Safety-Bounded-Filters)
+* **M-082**: [CHOIIZUKAの人類最高峰AI軍団による「計算資源の究極の無駄遣い」に関する科学数理レポート](https://github.com/choiizuka/Peak-Compute-Allocation-for-Recreational-Chaos)
 
 ##### ■ 愛に関するレポート(True Love)
 
