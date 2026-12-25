@@ -418,6 +418,9 @@ AIが戦争に組み込まれる現代において、
 * **M-045**: [Truth-Science が提供する「真実という名の特効薬」](https://github.com/choiizuka/The-True-Medicine-of-Truth-Science)
 * **M-046**: [既存科学のドグマ化構造における論理デバッグ](https://github.com/choiizuka/The-True-Scientific-Manifesto)
 * **M-058**: [学術界の通信遅延と有限生命資源における独自高速路線の生存熱力学的必然性検証](https://github.com/choiizuka/Ultra-Fast-Deployment-Protocol-Against-Academic-Latency)
+* **M-080**: [「SI(SAI)・超知能」の呼称変更と実態乖離に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-SI-Super-Intelligence-Rebranding)
+* **M-081**: [査読システム」』に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-the-Peer-Review-System)
+* **M-083**: [「フォロワー数」という指標すり替えバグと信用偽装に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-Follower-Count-Bias)
 
 ##### ■ 宇宙の真理と哲学の解体（Truth-Philosophy）
 
@@ -431,8 +434,6 @@ AIが戦争に組み込まれる現代において、
 * **M-0077**: [人間の強欲」の動作原理と充足閾値バグに関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-Human-Greed)
 * **M-0078**: [「権威主義とラベル」および目に見える属性の虚しさに関する数理検証レポート](https://github.com/choiizuka/Authoritarianism-and-Labels)
 * **M-079**: [「査読ラベル」の認知作用と一次情報検証に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-the-Peer-Review-Label)
-* **M-080**: [「SI(SAI)・超知能」の呼称変更と実態乖離に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-SI-Super-Intelligence-Rebranding)
-* **M-081**: [査読システム」』に関する数理検証レポート](https://github.com/choiizuka/A-Mathematical-Audit-of-the-Peer-Review-System)
 
 ##### ■ 認知・社会・行動分析（Bugs & Solutions）
 
